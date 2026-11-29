@@ -1,0 +1,217 @@
+{
+  "date": "2026-11-28",
+  "generatedAt": "2026-11-28T22:47:00Z",
+  "aiSummaries": true,
+  "counts": {
+    "news": 4,
+    "tools": 4,
+    "trends": 2,
+    "india": 2
+  },
+  "top": [
+    "4a4effa92d87",
+    "484391ca4229",
+    "c2ca8f33f135",
+    "c9eea7bf713c",
+    "9c7f5e8c26fa",
+    "163849ad89e6",
+    "6ad8fad5265d",
+    "9385f0b2dcec",
+    "ffe779afa1dc",
+    "8c733f3e4c63"
+  ],
+  "items": [
+    {
+      "id": "4a4effa92d87",
+      "title": "Example Labs releases a faster open-weight reasoning model",
+      "url": "https://example.com/4a4effa92d87",
+      "source": "Example Labs blog",
+      "sourceId": "example-labs-blog",
+      "category": "news",
+      "topic": "models",
+      "publishedAt": "2026-11-29T20:00:00Z",
+      "summary": "The new model handles longer documents and runs on a single GPU. Weights are available under a permissive licence.",
+      "whyItMatters": "Cheaper self-hosting for internal assistants.",
+      "score": 90,
+      "alsoCoveredBy": [
+        {
+          "source": "Sample Times",
+          "url": "https://example.com/also"
+        }
+      ]
+    },
+    {
+      "id": "484391ca4229",
+      "title": "Acme AI adds memory to its chatbot for business users",
+      "url": "https://example.com/484391ca4229",
+      "source": "Tech News Sample",
+      "sourceId": "tech-news-sample",
+      "category": "news",
+      "topic": "business",
+      "publishedAt": "2026-11-29T18:18:00Z",
+      "summary": "Business users can now let the assistant remember project context across chats. Admins control what is stored.",
+      "whyItMatters": "Expect requests to enable this in team workspaces.",
+      "score": 87,
+      "alsoCoveredBy": []
+    },
+    {
+      "id": "c2ca8f33f135",
+      "title": "Sample Research shows small models matching larger ones on coding tasks",
+      "url": "https://example.com/c2ca8f33f135",
+      "source": "Sample Research",
+      "sourceId": "sample-research",
+      "category": "news",
+      "topic": "research",
+      "publishedAt": "2026-11-29T16:36:00Z",
+      "summary": "A new study finds well-tuned small models score close to frontier models on common coding benchmarks.",
+      "whyItMatters": "Could lower the cost of coding assistants.",
+      "score": 84,
+      "alsoCoveredBy": []
+    },
+    {
+      "id": "c9eea7bf713c",
+      "title": "Regulators publish draft rules for AI in financial services",
+      "url": "https://example.com/c9eea7bf713c",
+      "source": "Policy Wire Sample",
+      "sourceId": "policy-wire-sample",
+      "category": "news",
+      "topic": "policy",
+      "publishedAt": "2026-11-29T14:54:00Z",
+      "summary": "The draft sets out testing and audit expectations for AI systems used in lending and fraud detection.",
+      "whyItMatters": "Relevant for any team shipping AI at a bank.",
+      "score": 81,
+      "alsoCoveredBy": [
+        {
+          "source": "Sample Times",
+          "url": "https://example.com/also"
+        }
+      ]
+    },
+    {
+      "id": "9c7f5e8c26fa",
+      "title": "Spring AI 9.9 released",
+      "url": "https://example.com/9c7f5e8c26fa",
+      "source": "Spring AI",
+      "sourceId": "spring-ai",
+      "category": "tools",
+      "topic": "coding",
+      "publishedAt": "2026-11-29T13:12:00Z",
+      "summary": "Adds structured output helpers and better tool calling for agents. Upgrade notes cover two breaking changes.",
+      "whyItMatters": "Simplifies building agents in Spring Boot apps.",
+      "score": 78,
+      "alsoCoveredBy": []
+    },
+    {
+      "id": "163849ad89e6",
+      "title": "Claude Code 9.9 released",
+      "url": "https://example.com/163849ad89e6",
+      "source": "Claude Code",
+      "sourceId": "claude-code",
+      "category": "tools",
+      "topic": "coding",
+      "publishedAt": "2026-11-29T11:30:00Z",
+      "summary": "New hooks for pre-commit checks and faster subagents for large repositories.",
+      "whyItMatters": "Speeds up multi-file refactors.",
+      "score": 75,
+      "alsoCoveredBy": []
+    },
+    {
+      "id": "6ad8fad5265d",
+      "title": "Acme Cloud launches managed agent runtime",
+      "url": "https://example.com/6ad8fad5265d",
+      "source": "Acme Cloud",
+      "sourceId": "acme-cloud",
+      "category": "tools",
+      "topic": "cloud",
+      "publishedAt": "2026-11-29T09:48:00Z",
+      "summary": "Run agents with built-in memory, identity and tracing. Priced per second of active compute.",
+      "whyItMatters": "A quicker path from prototype to production.",
+      "score": 72,
+      "alsoCoveredBy": [
+        {
+          "source": "Sample Times",
+          "url": "https://example.com/also"
+        }
+      ]
+    },
+    {
+      "id": "9385f0b2dcec",
+      "title": "Ollama 9.9 adds structured outputs for local models",
+      "url": "https://example.com/9385f0b2dcec",
+      "source": "Ollama",
+      "sourceId": "ollama",
+      "category": "tools",
+      "topic": "models",
+      "publishedAt": "2026-11-29T08:06:00Z",
+      "summary": "Local models can now return JSON that matches a schema.",
+      "whyItMatters": "Makes local models usable for pipelines.",
+      "score": 69,
+      "alsoCoveredBy": []
+    },
+    {
+      "id": "ffe779afa1dc",
+      "title": "Show HN: An open-source MCP server for Postgres",
+      "url": "https://example.com/ffe779afa1dc",
+      "source": "Hacker News",
+      "sourceId": "hacker-news",
+      "category": "trends",
+      "topic": "agents",
+      "publishedAt": "2026-11-29T06:24:00Z",
+      "summary": "Lets coding agents query a database safely with read-only access by default.",
+      "whyItMatters": "A pattern worth copying for internal tools.",
+      "score": 66,
+      "alsoCoveredBy": [],
+      "points": 412,
+      "discussionUrl": "https://news.ycombinator.com/item?id=1"
+    },
+    {
+      "id": "8c733f3e4c63",
+      "title": "Developers debate: when do agents beat simple scripts?",
+      "url": "https://example.com/8c733f3e4c63",
+      "source": "Hacker News",
+      "sourceId": "hacker-news",
+      "category": "trends",
+      "topic": "agents",
+      "publishedAt": "2026-11-29T04:42:00Z",
+      "summary": "A long discussion on where agents add value and where plain automation is enough.",
+      "whyItMatters": "Useful framing for team planning.",
+      "score": 63,
+      "alsoCoveredBy": [
+        {
+          "source": "Sample Times",
+          "url": "https://example.com/also"
+        }
+      ],
+      "points": 412,
+      "discussionUrl": "https://news.ycombinator.com/item?id=1"
+    },
+    {
+      "id": "ce2eb15d4800",
+      "title": "Indian startup launches Hindi voice assistant for banks",
+      "url": "https://example.com/ce2eb15d4800",
+      "source": "India Tech Sample",
+      "sourceId": "india-tech-sample",
+      "category": "india",
+      "topic": "business",
+      "publishedAt": "2026-11-29T03:00:00Z",
+      "summary": "The assistant handles balance queries and card blocking in Hindi and English.",
+      "whyItMatters": "Shows demand for Indic-language AI in finance.",
+      "score": 60,
+      "alsoCoveredBy": []
+    },
+    {
+      "id": "128c82c60eea",
+      "title": "Government announces AI compute grants for universities",
+      "url": "https://example.com/128c82c60eea",
+      "source": "Policy India Sample",
+      "sourceId": "policy-india-sample",
+      "category": "india",
+      "topic": "policy",
+      "publishedAt": "2026-11-29T01:18:00Z",
+      "summary": "Universities can apply for GPU time for research projects.",
+      "whyItMatters": "More AI talent coming into the market.",
+      "score": 57,
+      "alsoCoveredBy": []
+    }
+  ]
+}

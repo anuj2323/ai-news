@@ -1,0 +1,101 @@
+name: Daily update and deploy
+
+on:
+  schedule:
+    - cron: "17 22 * * *"   # 3:47 AM IST — main run (odd minute avoids the busy top of the hour)
+    - cron: "17 0 * * *"    # 5:47 AM IST — backup run; does nothing if today's edition already exists
+  workflow_dispatch:        # "Run workflow" button for a manual update
+  push:
+    branches: [main]
+    paths:
+      - "web/**"
+      - "config/**"
+      - "pipeline/**"
+      - ".github/workflows/daily.yml"
+
+permissions:
+  contents: write   # commit the day's JSON back to the repo
+  pages: write      # publish to GitHub Pages
+  id-token: write
+
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Compile and test the pipeline
+        run: |
+          cd pipeline
+          javac -d build $(find src test -name "*.java")
+          java -cp build news.SelfTest
+
+      - name: Fetch today's AI news
+        if: github.event_name != 'push'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+          AI_MODEL: ${{ vars.AI_MODEL }}
+          AI_BASE_URL: ${{ vars.AI_BASE_URL }}
+          SKIP_IF_DONE: ${{ github.event.schedule == '17 0 * * *' }}
+        run: java -cp pipeline/build news.Main
+
+      - name: Save today's data to the repo
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "ai-news-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "No new data to commit."
+          else
+            git commit -m "Daily update $(TZ=Asia/Kolkata date +%Y-%m-%d)"
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push origin HEAD:main && break
+              sleep 5
+            done
+          fi
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: Install website dependencies
+        run: npm ci
+        working-directory: web
+
+      - id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Build the website
+        run: npm run build
+        working-directory: web
+        env:
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+          NEXT_TELEMETRY_DISABLED: "1"
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: web/out
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,40 @@
+{
+  "feeds": [
+    { "id": "openai", "name": "OpenAI", "url": "https://openai.com/news/rss.xml", "category": "news", "weight": 5, "aiOnly": true },
+    { "id": "google-ai", "name": "Google AI blog", "url": "https://blog.google/technology/ai/rss/", "category": "news", "weight": 5, "aiOnly": true },
+    { "id": "deepmind", "name": "Google DeepMind", "url": "https://deepmind.google/blog/rss.xml", "category": "news", "weight": 5, "aiOnly": true },
+    { "id": "huggingface", "name": "Hugging Face blog", "url": "https://huggingface.co/blog/feed.xml", "category": "tools", "weight": 4, "aiOnly": true },
+    { "id": "microsoft-ai", "name": "Microsoft AI blog", "url": "https://blogs.microsoft.com/ai/feed/", "category": "news", "weight": 4, "aiOnly": true },
+    { "id": "nvidia", "name": "NVIDIA blog", "url": "https://blogs.nvidia.com/feed/", "category": "news", "weight": 4, "aiOnly": false },
+    { "id": "aws-whats-new", "name": "AWS What's New", "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/", "category": "tools", "weight": 4, "aiOnly": false },
+    { "id": "aws-ml-blog", "name": "AWS Machine Learning blog", "url": "https://aws.amazon.com/blogs/machine-learning/feed/", "category": "tools", "weight": 3, "aiOnly": true },
+    { "id": "github-changelog", "name": "GitHub Changelog", "url": "https://github.blog/changelog/feed/", "category": "tools", "weight": 4, "aiOnly": false },
+    { "id": "techcrunch-ai", "name": "TechCrunch AI", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "category": "news", "weight": 3, "aiOnly": true },
+    { "id": "verge-ai", "name": "The Verge AI", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", "category": "news", "weight": 3, "aiOnly": true },
+    { "id": "venturebeat-ai", "name": "VentureBeat AI", "url": "https://venturebeat.com/category/ai/feed/", "category": "news", "weight": 3, "aiOnly": true },
+    { "id": "infoq-ai", "name": "InfoQ AI, ML and data", "url": "https://feed.infoq.com/ai-ml-data-eng/", "category": "tools", "weight": 3, "aiOnly": true },
+    { "id": "simonwillison", "name": "Simon Willison", "url": "https://simonwillison.net/atom/everything/", "category": "trends", "weight": 3, "aiOnly": false },
+    { "id": "et-tech", "name": "Economic Times Tech", "url": "https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms", "category": "india", "weight": 3, "aiOnly": false },
+    { "id": "yourstory", "name": "YourStory", "url": "https://yourstory.com/feed", "category": "india", "weight": 3, "aiOnly": false },
+    { "id": "inc42", "name": "Inc42", "url": "https://inc42.com/feed/", "category": "india", "weight": 3, "aiOnly": false },
+    { "id": "aim", "name": "Analytics India Magazine", "url": "https://analyticsindiamag.com/feed/", "category": "india", "weight": 3, "aiOnly": false }
+  ],
+  "githubReleases": [
+    { "repo": "anthropics/claude-code", "name": "Claude Code", "category": "tools", "weight": 4 },
+    { "repo": "spring-projects/spring-ai", "name": "Spring AI", "category": "tools", "weight": 4 },
+    { "repo": "langchain4j/langchain4j", "name": "LangChain4j", "category": "tools", "weight": 3 },
+    { "repo": "langchain-ai/langchain", "name": "LangChain", "category": "tools", "weight": 3 },
+    { "repo": "run-llama/llama_index", "name": "LlamaIndex", "category": "tools", "weight": 3 },
+    { "repo": "strands-agents/sdk-python", "name": "Strands Agents", "category": "tools", "weight": 3 },
+    { "repo": "ollama/ollama", "name": "Ollama", "category": "tools", "weight": 4 },
+    { "repo": "vllm-project/vllm", "name": "vLLM", "category": "tools", "weight": 3 },
+    { "repo": "ggml-org/llama.cpp", "name": "llama.cpp", "category": "tools", "weight": 2 },
+    { "repo": "microsoft/playwright", "name": "Playwright", "category": "tools", "weight": 3 },
+    { "repo": "openai/openai-python", "name": "OpenAI Python SDK", "category": "tools", "weight": 2 },
+    { "repo": "anthropics/anthropic-sdk-python", "name": "Anthropic Python SDK", "category": "tools", "weight": 2 },
+    { "repo": "huggingface/transformers", "name": "Transformers", "category": "tools", "weight": 3 },
+    { "repo": "BerriAI/litellm", "name": "LiteLLM", "category": "tools", "weight": 2 },
+    { "repo": "crewAIInc/crewAI", "name": "CrewAI", "category": "tools", "weight": 2 }
+  ],
+  "hackerNews": { "enabled": true, "id": "hackernews", "name": "Hacker News", "category": "trends", "weight": 3, "minPoints": 80, "topN": 150 }
+}

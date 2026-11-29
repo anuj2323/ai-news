@@ -1,0 +1,22 @@
+{
+  "checkedAt": "2026-11-29T22:47:00Z",
+  "sources": [
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "type": "rss",
+      "ok": true,
+      "entriesRead": 20,
+      "newAiItems": 2,
+      "checkedAt": "2026-11-29T22:47:00Z"
+    },
+    {
+      "id": "deepmind",
+      "name": "Google DeepMind",
+      "type": "rss",
+      "ok": false,
+      "error": "HTTP 404",
+      "checkedAt": "2026-11-29T22:47:00Z"
+    }
+  ]
+}
