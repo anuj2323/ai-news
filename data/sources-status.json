@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T02:22:01.362539622Z",
+  "checkedAt": "2026-12-27T01:33:08.350636904Z",
   "sources": [
     {
       "id": "aws-ml-blog",
@@ -8,7 +8,7 @@
       "ok": true,
       "entriesRead": 20,
       "newAiItems": 0,
-      "checkedAt": "2026-12-26T02:22:02.482325379Z"
+      "checkedAt": "2026-12-27T01:33:09.539761354Z"
     },
     {
       "id": "aws-whats-new",
@@ -17,7 +17,7 @@
       "ok": true,
       "entriesRead": 100,
       "newAiItems": 0,
-      "checkedAt": "2026-12-26T02:22:02.382143441Z"
+      "checkedAt": "2026-12-27T01:33:09.569538863Z"
     },
     {
       "id": "aim",
@@ -25,8 +25,8 @@
       "type": "rss",
       "ok": true,
       "entriesRead": 50,
-      "newAiItems": 7,
-      "checkedAt": "2026-12-26T02:22:04.309060758Z"
+      "newAiItems": 3,
+      "checkedAt": "2026-12-27T01:33:11.037310380Z"
     },
     {
       "id": "gh-anthropics-anthropic-sdk-python",
@@ -35,7 +35,7 @@
       "ok": true,
       "entriesRead": 10,
       "newAiItems": 0,
-      "checkedAt": "2026-12-26T02:22:03.940602329Z"
+      "checkedAt": "2026-12-27T01:33:11.057298331Z"
     },
     {
       "id": "gh-anthropics-claude-code",
@@ -44,7 +44,7 @@
       "ok": true,
       "entriesRead": 10,
       "newAiItems": 0,
-      "checkedAt": "2026-12-26T02:22:03.158872451Z"
+      "checkedAt": "2026-12-27T01:33:10.408562445Z"
     },
     {
       "id": "gh-crewAIInc-crewAI",
@@ -52,8 +52,8 @@
       "type": "github",
       "ok": true,
       "entriesRead": 10,
-      "newAiItems": 0,
-      "checkedAt": "2026-12-26T02:22:04.130086412Z"
+      "newAiItems": 1,
+      "checkedAt": "2026-12-27T01:33:11.382217534Z"
     },
     {
       "id": "et-tech",
@@ -61,8 +61,8 @@
       "type": "rss",
       "ok": true,
       "entriesRead": 50,
-      "newAiItems": 0,
-      "checkedAt": "2026-12-26T02:22:02.626608052Z"
+      "newAiItems": 1,
+      "checkedAt": "2026-12-27T01:33:09.753017459Z"
     },
     {
       "id": "github-changelog",
@@ -71,7 +71,7 @@
       "ok": true,
       "entriesRead": 10,
       "newAiItems": 1,
-      "checkedAt": "2026-12-26T02:22:02.376690422Z"
+      "checkedAt": "2026-12-27T01:33:09.589881654Z"
     },
     {
       "id": "google-ai",
@@ -80,16 +80,15 @@
       "ok": true,
       "entriesRead": 20,
       "newAiItems": 0,
-      "checkedAt": "2026-12-26T02:22:02.107997867Z"
+      "checkedAt": "2026-12-27T01:33:09.369765773Z"
     },
     {
       "id": "deepmind",
       "name": "Google DeepMind",
       "type": "rss",
-      "ok": true,
-      "entriesRead": 100,
-      "newAiItems": 0,
-      "checkedAt": "2026-12-26T02:22:02.150653825Z"
+      "ok": false,
+      "error": "Content is not allowed in prolog.",
+      "checkedAt": "2026-12-27T01:33:09.243939937Z"
     },
     {
       "id": "hackernews",
@@ -97,8 +96,8 @@
       "type": "hackernews",
       "ok": true,
       "entriesRead": 150,
-      "newAiItems": 4,
-      "checkedAt": "2026-12-26T02:22:04.947539477Z"
+      "newAiItems": 9,
+      "checkedAt": "2026-12-27T01:33:12.445023365Z"
     },
     {
       "id": "huggingface",
@@ -107,7 +106,7 @@
       "ok": true,
       "entriesRead": 100,
       "newAiItems": 0,
-      "checkedAt": "2026-12-26T02:22:02.142449769Z"
+      "checkedAt": "2026-12-27T01:33:09.388965894Z"
     },
     {
       "id": "inc42",
@@ -115,8 +114,8 @@
       "type": "rss",
       "ok": true,
       "entriesRead": 24,
-      "newAiItems": 4,
-      "checkedAt": "2026-12-26T02:22:02.914847378Z"
+      "newAiItems": 2,
+      "checkedAt": "2026-12-27T01:33:09.946080213Z"
     },
     {
       "id": "infoq-ai",
@@ -124,8 +123,8 @@
       "type": "rss",
       "ok": true,
       "entriesRead": 15,
-      "newAiItems": 3,
-      "checkedAt": "2026-12-26T02:22:02.857231250Z"
+      "newAiItems": 2,
+      "checkedAt": "2026-12-27T01:33:09.782388347Z"
     },
     {
       "id": "gh-langchain-ai-langchain",
@@ -133,8 +132,8 @@
       "type": "github",
       "ok": true,
       "entriesRead": 10,
-      "newAiItems": 0,
-      "checkedAt": "2026-12-26T02:22:03.248284962Z"
+      "newAiItems": 1,
+      "checkedAt": "2026-12-27T01:33:10.269811391Z"
     },
     {
       "id": "gh-langchain4j-langchain4j",
@@ -143,7 +142,7 @@
       "ok": true,
       "entriesRead": 10,
       "newAiItems": 0,
-      "checkedAt": "2026-12-26T02:22:03.156668795Z"
+      "checkedAt": "2026-12-27T01:33:10.245950598Z"
     },
     {
       "id": "gh-BerriAI-litellm",
@@ -151,8 +150,8 @@
       "type": "github",
       "ok": true,
       "entriesRead": 10,
-      "newAiItems": 1,
-      "checkedAt": "2026-12-26T02:22:04.140286128Z"
+      "newAiItems": 0,
+      "checkedAt": "2026-12-27T01:33:11.343987253Z"
     },
     {
       "id": "gh-run-llama-llama_index",
@@ -161,15 +160,15 @@
       "ok": true,
       "entriesRead": 10,
       "newAiItems": 0,
-      "checkedAt": "2026-12-26T02:22:03.368612291Z"
+      "checkedAt": "2026-12-27T01:33:10.730544098Z"
     },
     {
       "id": "microsoft-ai",
       "name": "Microsoft AI blog",
       "type": "rss",
       "ok": false,
-      "error": "HTTP 410 from blogs.microsoft.com: <!DOCTYPE html>\n<html lang=\"en-US\" dir=\"ltr\">\n<head>\n\t<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n\t",
-      "checkedAt": "2026-12-26T02:22:02.001356553Z"
+      "error": "HTTP 410 from blogs.microsoft.com: <error>\n    <code>wp_die</code>\n    <title><![CDATA[WordPress &amp;rsaquo; Error]]></title>\n    <message><![CDATA[This site h",
+      "checkedAt": "2026-12-27T01:33:09.164652378Z"
     },
     {
       "id": "nvidia",
@@ -178,7 +177,7 @@
       "ok": true,
       "entriesRead": 18,
       "newAiItems": 0,
-      "checkedAt": "2026-12-26T02:22:02.438376917Z"
+      "checkedAt": "2026-12-27T01:33:09.412079200Z"
     },
     {
       "id": "gh-ollama-ollama",
@@ -187,7 +186,7 @@
       "ok": true,
       "entriesRead": 10,
       "newAiItems": 0,
-      "checkedAt": "2026-12-26T02:22:03.488923969Z"
+      "checkedAt": "2026-12-27T01:33:10.590919779Z"
     },
     {
       "id": "openai",
@@ -196,7 +195,7 @@
       "ok": true,
       "entriesRead": 1492,
       "newAiItems": 0,
-      "checkedAt": "2026-12-26T02:22:02.413769607Z"
+      "checkedAt": "2026-12-27T01:33:09.831631773Z"
     },
     {
       "id": "gh-openai-openai-python",
@@ -205,7 +204,7 @@
       "ok": true,
       "entriesRead": 10,
       "newAiItems": 0,
-      "checkedAt": "2026-12-26T02:22:03.868023412Z"
+      "checkedAt": "2026-12-27T01:33:11.055733489Z"
     },
     {
       "id": "gh-microsoft-playwright",
@@ -214,7 +213,7 @@
       "ok": true,
       "entriesRead": 10,
       "newAiItems": 0,
-      "checkedAt": "2026-12-26T02:22:03.766496715Z"
+      "checkedAt": "2026-12-27T01:33:10.996728424Z"
     },
     {
       "id": "simonwillison",
@@ -222,8 +221,8 @@
       "type": "rss",
       "ok": true,
       "entriesRead": 30,
-      "newAiItems": 1,
-      "checkedAt": "2026-12-26T02:22:02.567747379Z"
+      "newAiItems": 2,
+      "checkedAt": "2026-12-27T01:33:09.740031242Z"
     },
     {
       "id": "gh-spring-projects-spring-ai",
@@ -232,7 +231,7 @@
       "ok": true,
       "entriesRead": 10,
       "newAiItems": 0,
-      "checkedAt": "2026-12-26T02:22:03.032912935Z"
+      "checkedAt": "2026-12-27T01:33:10.252053849Z"
     },
     {
       "id": "gh-strands-agents-sdk-python",
@@ -241,7 +240,7 @@
       "ok": true,
       "entriesRead": 10,
       "newAiItems": 0,
-      "checkedAt": "2026-12-26T02:22:03.628855439Z"
+      "checkedAt": "2026-12-27T01:33:10.758486011Z"
     },
     {
       "id": "techcrunch-ai",
@@ -249,8 +248,8 @@
       "type": "rss",
       "ok": true,
       "entriesRead": 20,
-      "newAiItems": 4,
-      "checkedAt": "2026-12-26T02:22:02.262074463Z"
+      "newAiItems": 3,
+      "checkedAt": "2026-12-27T01:33:09.563797055Z"
     },
     {
       "id": "verge-ai",
@@ -258,8 +257,8 @@
       "type": "rss",
       "ok": true,
       "entriesRead": 10,
-      "newAiItems": 2,
-      "checkedAt": "2026-12-26T02:22:02.416041887Z"
+      "newAiItems": 0,
+      "checkedAt": "2026-12-27T01:33:09.548547771Z"
     },
     {
       "id": "gh-huggingface-transformers",
@@ -268,7 +267,7 @@
       "ok": true,
       "entriesRead": 10,
       "newAiItems": 0,
-      "checkedAt": "2026-12-26T02:22:04.050202036Z"
+      "checkedAt": "2026-12-27T01:33:11.415212673Z"
     },
     {
       "id": "venturebeat-ai",
@@ -276,7 +275,7 @@
       "type": "rss",
       "ok": false,
       "error": "HTTP 429 from venturebeat.com: <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-wi",
-      "checkedAt": "2026-12-26T02:22:08.546334061Z"
+      "checkedAt": "2026-12-27T01:33:15.645921351Z"
     },
     {
       "id": "yourstory",
@@ -284,8 +283,8 @@
       "type": "rss",
       "ok": true,
       "entriesRead": 20,
-      "newAiItems": 1,
-      "checkedAt": "2026-12-26T02:22:02.605864606Z"
+      "newAiItems": 0,
+      "checkedAt": "2026-12-27T01:33:09.835520878Z"
     },
     {
       "id": "gh-ggml-org-llama.cpp",
@@ -294,7 +293,7 @@
       "ok": true,
       "entriesRead": 10,
       "newAiItems": 0,
-      "checkedAt": "2026-12-26T02:22:03.902054219Z"
+      "checkedAt": "2026-12-27T01:33:10.992247712Z"
     },
     {
       "id": "gh-vllm-project-vllm",
@@ -302,8 +301,8 @@
       "type": "github",
       "ok": true,
       "entriesRead": 10,
-      "newAiItems": 1,
-      "checkedAt": "2026-12-26T02:22:03.605276955Z"
+      "newAiItems": 0,
+      "checkedAt": "2026-12-27T01:33:10.795073332Z"
     }
   ]
 }
